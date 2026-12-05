@@ -2,7 +2,8 @@
 
 This repository contains the dataset and source code for the paper "Harm-GIF: Benchmarking Chinese Harmful GIF Detection via Cross-modal Adaptive Fusion of Enhanced Evidence".
 
-* Warning: The samples presented by this paper may be considered offensive or vulgar.* 
+**Warning: The samples presented by this paper may be considered offensive or vulgar.**
+
 
 ## Chinese Harmful GIF Detection Beachmark: Harm-GIF
 
