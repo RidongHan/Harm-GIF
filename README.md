@@ -29,10 +29,10 @@ python train.py [arguments list]
 If you want to use the resources, please cite the following paper. 
 ~~~
 @inproceedings{han2026harm-gif,
-title={Towards Comprehensive Detection of Chinese Harmful Memes},
-author={Harm-GIF: Benchmarking Chinese Harmful GIF Detection via Cross-modal Adaptive Fusion of Enhanced Evidence},
+title={Harm-GIF: Benchmarking Chinese Harmful GIF Detection via Cross-modal Adaptive Fusion of Enhanced Evidence},
+author={Ridong Han, Mingrui Zhang, Zhongnian Li, Tongfeng Sun, Xinzheng Xu},
 booktitle={},
-year={},
+year={2026},
 url={}
 }
 ~~~
